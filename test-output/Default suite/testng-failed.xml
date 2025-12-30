@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.EasyCalulation.TestCases.VerifyLogin">
+      <class name="com.Assignment1.TestCases.VerifyLogin">
         <methods>
           <include name="CheckValidUser"/>
         </methods>
-      </class> <!-- com.EasyCalulation.TestCases.VerifyLogin -->
+      </class> <!-- com.Assignment1.TestCases.VerifyLogin -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
